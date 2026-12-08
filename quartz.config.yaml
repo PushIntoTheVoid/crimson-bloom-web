@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: crimson-bloom-web.github.io
+  baseUrl: crimsonbloomweb.quartzcommunity.com
   ignorePatterns:
     - private
     - templates
@@ -231,8 +231,7 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        GitHub: https://github.com/PushIntoTheVoid/crimson-bloom-web
     layout:
       position: footer
       priority: 50
